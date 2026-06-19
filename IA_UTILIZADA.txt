@@ -1,0 +1,9 @@
+IA utilizada: GitHub Copilot
+
+Promps:
+
+-Mejora el estilo de la pagina y has que se vea mas profesional
+"Copilot decoró la pagina, la fuente, los colores y en resumen lo hizo mas profesional"
+
+-Ayúdame para que la tabla se actualice cada vez que se registra algo en la tabla
+"Copilot agregó un par de  líneas al html y al script para lograr que la tabla se actualice sola sin refrescar la página"

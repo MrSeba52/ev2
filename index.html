@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeslaSys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>TeslaSys</h2>
+        <h1>Sistema de Registro de solicitudes de soporte</h1>
+    </header>
+    <div id="notificationOverlay" class="notification-overlay" aria-live="polite" role="alertdialog" aria-modal="true" aria-hidden="true">
+        <div class="notification-card">
+            <p id="notificationText"></p>
+            <button type="button" id="notificationClose">Aceptar</button>
+        </div>
+    </div>
+    <div class="page-content">
+        <form id="supportForm" action="">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="department">Area de Trabajo:</label>
+            <input type="text" id="department" name="department" required>
+            <label for="tipo">Tipo de Solicitud:</label>
+            <select id="tipo" name="tipo" required>
+                <option value="">--Seleccione--</option>
+                <option class="hardware" value="hardware">Hardware</option>
+                <option class="software" value="software">Software</option>
+                <option class="redes" value="redes">Redes</option>
+                <option class="seguridad" value="seguridad">Seguridad</option>
+            </select>
+            <label for="request">Descripcion del problema:</label>
+            <textarea id="request" name="request" rows="4" required></textarea>
+            <div class="button-row">
+                <button type="submit">Registrar Solicitud</button>
+                <button type="button" id="clearButton">Limpiar Formulario</button>
+            </div>
+        </form>
+        <div class="table-container">
+            <h3>Solicitudes registradas</h3>
+            <table id="requestsTable">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Área</th>
+                        <th>Tipo</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-title">TeslaSys</p>
+                <p>Servicio de soporte interno para solicitudes de hardware, software, redes y seguridad.</p>
+            </div>
+            <div class="footer-meta">
+                <p>Contacto: soporte@teslasys.cl</p>
+                <p>&copy; 2024 TeslaSys. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
